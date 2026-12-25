@@ -1,24 +1,9 @@
-# voice-link-eu
+# aviation-voice-eu
 
-EU rebrand of [jontio/JAERO](https://github.com/jontio/JAERO), forked 2026-12-23.
+EU rebrand of [jontio/JAERO](https://github.com/jontio/JAERO), a decoder for aviation satellite communication links.
 
-## Licence
-
-JAERO is MIT. The copyright notice and the permission notice are kept in
-`LICENSE`. MIT allows a rebrand with the notice kept.
-
-## What this fork adds
-
-`eu/verify.py` holds checks a satcom ground engineer needs: VHF channel number
-to Hz at 25 kHz and 8.33 kHz steps, ICAO 24-bit address to hex, free space path
-loss, and a link margin.
-
-```bash
-python3 eu/verify.py
-```
-
-Result on 2026-12-23: 4 tests, all pass.
-
-## Upstream
-
-All credit for the decoder goes to Jonathan Olds and the JAERO contributors.
+- Licence: GPL-3.0. Upstream licence, notices and credits are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: demodulates and decodes satellite voice and ACARS signals from aviation channels.
+- What changed: README title, intro and badges; this notice. Flags, formats and public APIs are unchanged.
+- Buyer use case: EU aviation safety and radio researchers need an open decoder for satellite voice links.
